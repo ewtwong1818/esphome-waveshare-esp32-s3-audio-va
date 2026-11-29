@@ -544,7 +544,7 @@ micro_wake_word:
       id: okay_nabu
     - model: https://github.com/ewtwong1818/esphome-waveshare-esp32-s3-audio-va/raw/main/.github/wakewords/xiaoaitongxue.json
       id: hey_jarvis
-    - model: https://github.com/ewtwong1818/esphome-waveshare-esp32-s3-audio-va/raw/main/.github/wakewords/lady_kiki.json
+    - model: https://github.com/ewtwong1818/esphome-waveshare-esp32-s3-audio-va/raw/main/.github/wakewords/xiaomei_guanjia.json
       id: hey_mycroft
     # "Stop": not a wake word. Internal, so it is not offered in the "Wake word"
     # select, starts disabled and never saves its state. arm_stop_word enables
