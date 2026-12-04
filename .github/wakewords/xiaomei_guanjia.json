@@ -1,7 +1,7 @@
 {
   "type": "micro",
   "wake_word": "小美管家",
-  "author": "custom_cantonese_balanced",
+  "author": "custom_cantonese_anti_xiaoai_tv",
   "website": "https://github.com",
   "model": "xiaomei_guanjia.tflite",
   "trained_languages": [
