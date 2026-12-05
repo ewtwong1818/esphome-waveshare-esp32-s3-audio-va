@@ -394,7 +394,7 @@ aec_speexdsp:
   frame_size: ${aec_frame_size}
   filter_length: ${aec_filter_length}
   noise_suppression: true
-  noise_suppression_level_db: 20
+  noise_suppression_level_db: 10
   # Residual echo suppression with only playback / with playback and speech.
   # Keep the second well below the first, or the user's voice is suppressed
   # along with the echo.
