@@ -89,7 +89,7 @@ substitutions:
   # canceller to model the echo. 30 dB puts it near -20 dBFS with headroom.
   # Options: 0 - 37.5 (3 dB steps up to 33). Lower it if "AEC reference peak"
   # gets near 32767 at full volume.
-  aec_ref_gain: 24db
+  aec_ref_gain: 30db
   # Canceller size. SpeexDSP puts its state in internal RAM, which the S3 has
   # little of: frame 256 / filter 1024 took 90 KB and left 10 KB free, and the
   # board crash-looped. Frame 128 / filter 512 (32 ms echo tail, enough for a
@@ -394,7 +394,7 @@ aec_speexdsp:
   frame_size: ${aec_frame_size}
   filter_length: ${aec_filter_length}
   noise_suppression: true
-  noise_suppression_level_db: 10
+  noise_suppression_level_db: 20
   # Residual echo suppression with only playback / with playback and speech.
   # Keep the second well below the first, or the user's voice is suppressed
   # along with the echo.
